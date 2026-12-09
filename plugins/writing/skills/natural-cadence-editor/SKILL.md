@@ -37,7 +37,7 @@ People skim. Always pick the shortest version that still passes the Subvocalizat
 
 ## Review Checklist
 
-When scanning drafts, check for these five specific failure modes:
+When scanning drafts, check for these six specific failure modes:
 
 | Failure Mode | Warning Signs | Correction Rule |
 | :--- | :--- | :--- |
@@ -46,6 +46,7 @@ When scanning drafts, check for these five specific failure modes:
 | **Alliterative Jam** | Unintentional strings of similar plosives, liquids or sibilants (*p*, *r*, *l*, *s*) | Read rhythmically; introduce contrasting consonant sounds. |
 | **Vague Placeholder Prose** | Generic nouns (*"each line"*, *"the item"*, *"it"*) and weak spatial verbs (*"comes from"*, *"goes to"*) | Replace placeholders with concrete domain terms and explicit relationship verbs (*"linked to"*, *"maps to"*). |
 | **Personified Objects** | Verbs that need a body or a mind, used on software: *holds*, *carries*, *grabs*, *sees*, *names*, *tells*, *asks*, *knows*, *wants*, *decides* | Drop the verb for a preposition or possessive (*"the role with the permission"*, *"the record's name field"*). If a verb is needed, use one a machine does: *has*, *stores*, *returns*, *sends*, *lists*. |
+| **Past-Tense Reader Actions** | Past-tense verbs for things the reader does with the product: *you saved*, *you created*, *you enabled*, *you selected* | Use present tense or a plain noun phrase (*"your profiles"*, *"profiles you save"*). Keep past tense only for real events: changelog entries (*Added*, *Fixed*) and error or status messages (*"The upload failed"*). |
 
 ## Quick Transformation Patterns
 
@@ -66,3 +67,7 @@ When scanning drafts, check for these five specific failure modes:
   - *Fix:* "Fixed the record page check, which was reading any active tab instead of the NetSuite tab making the request."
   - *Draft:* "Assign the role that holds the permission."
   - *Fix:* "Assign the role with the permission."
+
+- **Past-tense reader action pattern:**
+  - *Draft:* "Applies a custom grouping of enabled and disabled features, from four presets or profiles you saved."
+  - *Fix:* "Applies a custom grouping of enabled and disabled features from four presets or your own profiles."
